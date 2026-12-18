@@ -4,7 +4,7 @@
         "Name":  "Contextual",
         "InternalName":  "Contextual",
         "AssemblyVersion":  "1.0.0.0",
-        "Description":  "Open /ctx glam to switch between Glamourer designs linked to your current context. Filter by character, job, weather or time. Guests can use Penumbra to load venue furniture mods before entering. Open /ctx for setup.",
+        "Description":  "Set a wardrobe for each venue. Wear a favorite Glamourer design automatically when you arrive, or switch between the looks you picked for that location. Tailor your choices by character, job, weather, or time of day. Load Penumbra furniture mods before you enter a house or as soon as you reach the ward.",
         "Punchline":  "Switch glamours by location and load furniture mods before entry.",
         "ApplicableVersion":  "any",
         "DalamudApiLevel":  15,
