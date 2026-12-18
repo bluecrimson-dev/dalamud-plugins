@@ -20,9 +20,9 @@
                  ],
         "RepoUrl":  "https://github.com/bluecrimson-dev/dalamud-plugins",
         "Changelog":  "Context-based glamour switching, optional entry looks, early furniture loading and shared settings across clients.",
-        "IconUrl":  "https://bluecrimson-dev.github.io/dalamud-plugins/v1.0.0.0/icon.png",
-        "DownloadLinkInstall":  "https://bluecrimson-dev.github.io/dalamud-plugins/v1.0.0.0/Contextual.zip",
-        "DownloadLinkUpdate":  "https://bluecrimson-dev.github.io/dalamud-plugins/v1.0.0.0/Contextual.zip",
+        "IconUrl":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.0.0.0/icon.png",
+        "DownloadLinkInstall":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.0.0.0/Contextual.zip",
+        "DownloadLinkUpdate":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.0.0.0/Contextual.zip",
         "LastUpdate":  "1797617534",
         "IsHide":  false,
         "IsTestingExclusive":  false

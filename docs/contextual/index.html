@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contextual by Elayna</title>
+<link rel="icon" href="v1.0.0.0/icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 12% 0%,#252043,transparent 65%),#0b1020;color:#f5f4ff;font:17px/1.6 system-ui,sans-serif}
+main{width:min(760px,90%);margin:7vh auto}
+header,footer,.feed{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+img{width:clamp(72px,17vw,124px)}
+h1{font-size:clamp(2rem,7vw,3.8rem);line-height:1.05;letter-spacing:-.045em;margin:.2rem 0 .45rem}
+header .author{font-weight:650;color:#b5a0ff}header small{color:#c6cce1}
+p,li,footer{color:#c6cce1}p.intro{font-size:1.22rem;color:#eeefff}
+strong{color:#fff}
+h2{font-size:1.2rem;margin:1.8rem 0 .4rem}
+.feed{background:#141c32;padding:.9rem 1rem;border:1px solid #495276;border-radius:12px;gap:.7rem}
+code{color:#9df2e3;overflow-wrap:anywhere}
+.feed code{flex:1;min-width:12rem;font-size:.94rem}
+button{color:#111b2b;background:#89eed8;border:0;border-radius:8px;font:inherit;font-weight:650;cursor:pointer;padding:.4rem .8rem}
+button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+li{margin-bottom:.55rem}ol{padding-left:1.6rem}
+li::marker{color:#b5a0ff;font-weight:700}
+details{margin:1.6rem 0;padding:1rem;border:1px solid #495276;border-radius:12px}summary{cursor:pointer;color:#9df2e3;font-weight:650}details code{margin-right:.5rem}
+a{color:#a7ecff}footer{margin-top:2rem;border-top:1px solid #39425d;padding:1rem 0;font-size:.87rem;justify-content:space-between}
+</style>
+<main>
+<p><a href="../">&larr; All plugins</a></p>
+<header><img alt="" src="v1.0.0.0/icon.png"><div><h1>Contextual</h1><div class="author">by Elayna</div><small>Version 1.0.0.0</small></div></header>
+<p class="intro">Switch between glamours that fit the occasion. Load a venue's furniture mods before you walk through the door.</p>
+<nav><a href="#install">Installation</a> &middot; <a href="#priority">Context priorities</a> &middot; <a href="#commands">Chat commands</a></nav>
+<h2>Dress for the occasion</h2>
+<p>Create a context for each example. Set its location and conditions, then link a Glamourer design under <strong>Actions &gt; Glamours</strong> and select it under <strong>On entry</strong>. The design applies when that context becomes the active glamour context, even if the weather or time changes during your visit.</p>
+<ul>
+<li><strong>Club outfit.</strong> Choose the club's exact address and set <strong>Area</strong> to <strong>Both</strong>. Wear your club outfit as soon as you arrive on the premises.</li>
+<li><strong>Raincoat outside.</strong> At the same address, set <strong>Area</strong> to <strong>Yard</strong> and choose <strong>Rain</strong> under <strong>Weather &amp; Schedule</strong>. Your raincoat applies only while you are outside in that yard and it is raining.</li>
+<li><strong>Pajamas at home.</strong> Choose your home address, set <strong>Area</strong> to <strong>Interior</strong> and set <strong>Eorzea hours</strong> to <strong>22:00 to 06:00</strong>. Use <strong>Local hours</strong> instead if you prefer your own bedtime.</li>
+</ul>
+<p>Enable each context and turn on context automation in Preferences. You can also filter by character or job.</p>
+<h2>Switch between a venue's looks</h2>
+<p>Link your dance outfit, formalwear and casual look to the club context. Open <code>/ctx glam</code> to see only the designs linked to the active glamour context. Click a name to change immediately. Leave <strong>On entry</strong> off for manual selection, or choose <strong>Turn off</strong> to end the override for this visit.</p>
+<h2 id="priority">When contexts overlap</h2>
+<p>Put <strong>Raincoat</strong> above <strong>Club</strong> using <strong>Up</strong> in the context list. Both match in the rainy yard. The raincoat wins the glamour tie, while the club's furniture profile can stay active. When you go inside or the rain stops, <strong>Club</strong> takes over again. Extra conditions filter matches without raising their priority.</p>
+<ul>
+<li><strong>Glamours</strong> use one matching context with linked designs. Exact address wins over size and layout, then house size alone. List order breaks ties. The Switcher shows that context's list. Minion effects independently use the first matching exact address with linked effects.</li>
+<li><strong>Mod profiles</strong> can combine. For the same mod in the same collection, one whole entry wins. Interior takes precedence over Estate, then Ward. Within a timing, location specificity and list order break ties.</li>
+<li><strong>Stop lower-priority contexts</strong> under <strong>Actions</strong> blocks every lower automatic match, even for actions left empty. Contexts rank by their strongest current match (Interior, Estate, Ward), then location specificity and list order. Keep this off on <strong>Raincoat</strong> if you want <strong>Club</strong> to keep supplying furniture. Manual profiles are independent.</li>
+</ul>
+<h2>Load furniture before it appears</h2>
+<p>As a guest, add the venue's furniture mods under <strong>Library &gt; Mod profiles</strong>. The game needs each mod active before it renders the furniture. Set <strong>Activation timing</strong> separately for each mod.</p>
+<ul>
+<li><strong>Estate for indoor furniture.</strong> Load the mod at the plot before entering the house. <strong>Interior</strong> can be too late because the room is already loading.</li>
+<li><strong>Ward for yard furniture.</strong> Load the mod as soon as you enter the ward, before the yard comes into view. This applies throughout the ward.</li>
+</ul>
+<p>Link the profile under <strong>Contexts &gt; Actions &gt; Mod profile</strong>. Use the exact estate address and <strong>Area &gt; Both</strong>. Keep the furniture context free of indoor, weather or schedule restrictions that could delay loading. Check Status before entering.</p>
+<h2 id="install">Install with Dalamud</h2>
+<p>This is a third-party plugin repository. Only add repositories you trust. Disable any development copy of Contextual first.</p>
+<div class="feed"><code id="url">https://bluecrimson-dev.github.io/dalamud-plugins/repo.json</code><button type="button" id="copy" aria-live="polite">Copy URL</button></div>
+<ol>
+<li>Open Dalamud Settings with <code>/xlsettings</code>. Under Experimental, add the URL to Custom Plugin Repositories and save.</li>
+<li>Open the plugin installer with <code>/xlplugins</code>. Search for Contextual and install it. Use the same installer for updates.</li>
+<li>Open <code>/ctx</code> and choose <strong>Tutorial &rarr; First venue</strong>. Check the box beside the context name, then enable context automation in Preferences.</li>
+</ol>
+<h2>What you need</h2>
+<p>Use Glamourer for designs and Penumbra for mod profiles. Supply your own designs and mods.</p>
+<h2>Optional minion effects for owners</h2>
+<p>For a skybox at your home or venue, create an effect in <strong>Library &gt; Minion effects</strong> with the correct mod and a supported stationary minion you have unlocked. Link it under <strong>Contexts &gt; Actions &gt; Minion effects</strong>. Use <strong>Position</strong> to save its indoor placement and select it under <strong>On house entry</strong>.</p>
+<p>When you enter the house, Contextual enables the mod, summons the minion and places it at the saved position. Open <code>/ctx vfx</code> to switch among the effects linked to this venue and available in your current area.</p>
+<p>If a venue prohibits minions, leave them dismissed and keep automatic summoning off.</p>
+<details id="commands"><summary>Chat commands</summary>
+<p>Use <code>/ctx</code> or <code>/contextual</code> in game chat. Open <code>/ctx about</code> to search these shortcuts.</p>
+<p><strong>Windows and switching</strong></p>
+<ul>
+<li><code>/ctx</code> Open Contexts.</li>
+<li><code>/ctx contexts</code> Open Contexts.</li>
+<li><code>/ctx glam</code> Toggle the Glamours tab of the Switcher.</li>
+<li><code>/ctx glam off</code> End the glamour override for this visit.</li>
+<li><code>/ctx vfx</code> Toggle the Minion VFX tab of the Switcher.</li>
+<li><code>/ctx overview</code> Open the Status page.</li>
+<li><code>/ctx profiles</code> Open Mod profiles.</li>
+<li><code>/ctx utilities</code> Open Tools and Diagnostics.</li>
+<li><code>/ctx settings</code> Open Preferences.</li>
+<li><code>/ctx about</code> Open About and the command reference.</li>
+<li><code>/ctx help</code> Print a command summary in chat.</li>
+</ul>
+<p><strong>Automation and diagnostics</strong></p>
+<ul>
+<li><code>/ctx on</code> Enable automation.</li>
+<li><code>/ctx off</code> Disable automation, clear manual profiles and release temporary overrides.</li>
+<li><code>/ctx restore</code> Clear manual profiles and release temporary overrides. Automation can reapply them.</li>
+<li><code>/ctx status</code> Print the location, override status and override count.</li>
+<li><code>/ctx log</code> Open the full diagnostics log.</li>
+<li><code>/ctx penumbra</code> Refresh Penumbra information and print the collection and mod count.</li>
+</ul>
+</details>
+<h2>Your settings</h2>
+<p>Saved contexts and character filters stay on your computer. Clients using the same settings folder share saved changes. Review log excerpts for private details before sharing them.</p>
+<footer><span>Independent plugin &middot; Not affiliated with Square Enix</span><a href="https://github.com/bluecrimson-dev/dalamud-plugins">Project and support</a></footer>
+</main>
+<script>
+const commands=document.getElementById('commands');
+function revealCommands(){if(location.hash==='#commands')commands.open=true}
+window.addEventListener('hashchange',revealCommands);
+revealCommands();
+const copy=document.getElementById('copy'),url=document.getElementById('url');
+copy.addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText(url.textContent);copy.textContent='Copied'}
+ catch{const selection=window.getSelection();selection.selectAllChildren(url);copy.textContent='Press Ctrl+C'}
+ setTimeout(()=>copy.textContent='Copy URL',2500);
+});
+</script>
+</html>
