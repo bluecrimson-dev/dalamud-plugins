@@ -25,6 +25,10 @@
         "DownloadLinkUpdate":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.0.0.0/Contextual.zip",
         "LastUpdate":  "1797617534",
         "IsHide":  false,
-        "IsTestingExclusive":  false
+        "IsTestingExclusive":  false,
+        "TestingAssemblyVersion":  "1.0.1.2",
+        "TestingDalamudApiLevel":  15,
+        "DownloadLinkTesting":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.0.1.2/Contextual.zip",
+        "TestingChangelog":  "Keep active effects through brief redraws, recheck companion identity during placement, and limit background mod scans."
     }
 ]
