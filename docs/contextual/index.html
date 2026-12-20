@@ -27,7 +27,7 @@ a{color:#a7ecff}footer{margin-top:2rem;border-top:1px solid #39425d;padding:1rem
 </style>
 <main>
 <p><a href="../">&larr; All plugins</a></p>
-<header><img alt="" src="v1.0.0.0/icon.png"><div><h1>Contextual</h1><div class="author">by Elayna</div><small>Stable Version 1.0.0 &middot; Build 0</small><small>Testing 1.0.1.2</small></div></header>
+<header><img alt="" src="v1.0.0.0/icon.png"><div><h1>Contextual</h1><div class="author">by Elayna</div><small>Stable Version 1.0.0</small><small>Testing 1.0.1.116</small></div></header>
 <p class="intro">Switch between glamours that fit the occasion. Load a venue's furniture mods before you walk through the door.</p>
 <nav><a href="#install">Installation</a> &middot; <a href="#priority">Context priorities</a> &middot; <a href="#commands">Chat commands</a></nav>
 <h2>Dress for the occasion</h2>
@@ -45,7 +45,7 @@ a{color:#a7ecff}footer{margin-top:2rem;border-top:1px solid #39425d;padding:1rem
 <ul>
 <li><strong>Glamours</strong> use one matching context with linked designs. Exact address wins over size and layout, then house size alone. List order breaks ties. The Switcher shows that context's list. Minion effects independently use the first matching exact address with linked effects.</li>
 <li><strong>Mod profiles</strong> can combine. For the same mod in the same collection, one whole entry wins. Interior takes precedence over Estate, then Ward. Within a timing, location specificity and list order break ties.</li>
-<li><strong>Stop lower-priority contexts</strong> under <strong>Actions</strong> blocks every lower automatic match, even for actions left empty. Contexts rank by their strongest current match (Interior, Estate, Ward), then location specificity and list order. Keep this off on <strong>Raincoat</strong> if you want <strong>Club</strong> to keep supplying furniture. Manual profiles are independent.</li>
+<li><strong>Stop lower-priority contexts</strong> under <strong>Actions</strong> blocks lower automatic matches, even for actions left empty. A ward-only match blocks later ward preloads but keeps Anywhere active until you reach the property. Contexts rank by their strongest current match (Interior, Estate, Ward), then location specificity and list order. Keep this off on <strong>Raincoat</strong> if you want <strong>Club</strong> to keep supplying furniture. Manual profiles are independent.</li>
 </ul>
 <h2>Load furniture before it appears</h2>
 <p>As a guest, add the venue's furniture mods under <strong>Library &gt; Mod profiles</strong>. The game needs each mod active before it renders the furniture. Set <strong>Activation timing</strong> separately for each mod.</p>
@@ -60,15 +60,15 @@ a{color:#a7ecff}footer{margin-top:2rem;border-top:1px solid #39425d;padding:1rem
 <ol>
 <li>Open Dalamud Settings with <code>/xlsettings</code>. Under Experimental, add the URL to Custom Plugin Repositories and save.</li>
 <li>Open the plugin installer with <code>/xlplugins</code>. Search for Contextual and install it. Use the same installer for updates.</li>
-<li>Open <code>/ctx</code> and choose <strong>Tutorial &rarr; First venue</strong>. Check the box beside the context name, then enable context automation in Preferences.</li>
+<li>Open <code>/ctx contexts</code> and choose <strong>Tutorial &rarr; First venue</strong>. Check the box beside the context name, then enable context automation in Preferences.</li>
 </ol>
-<h2>Stable release</h2><p>Context-based glamour switching, optional entry looks, early furniture loading and shared settings across clients.</p><h2>Try Contextual 1.0.1.2</h2>
-<p>Keep active effects through brief redraws, recheck companion identity during placement, and limit background mod scans.</p>
+<h2>Stable release</h2><p>Context-based glamour switching, optional entry looks, early furniture loading and shared settings across clients.</p><h2>Try Contextual 1.0.1.116</h2>
+<p>See your current glamour in the Quick Switcher, including gear matches outside the context list. Restore your previous outfit when a glamour context ends, preserving manual changes. Reapply Glamourer automation when no wardrobe is active. Use the title-bar gear for the full window or keep the Switcher open between contexts in Preferences. Use Anywhere to activate glamours and mod profiles by character, job, weather or schedule. Reapply the active look after a job change. Ward furniture can load without interrupting Anywhere outfits. Venue rules take priority at the property. Keep indoor effects in place while walking around large houses, recover from brief redraws, and include the build number in diagnostics.</p>
 <p>The testing build is optional. Back up your settings before trying it. Keep the same repository URL.</p>
 <ol>
 <li>Open <code>/xlsettings</code>, enable plugin testing builds under Experimental and save.</li>
 <li>In <code>/xlplugins</code>, opt into testing for Contextual and install the offered update.</li>
-<li>Check <code>/ctx about</code> for version 1.0.1.2. Include this version when reporting a problem.</li>
+<li>Check <code>/ctx about</code> for 1.0.1 (build 116). Include this version when reporting a problem.</li>
 </ol>
 <p>To stop receiving test updates, opt out for Contextual. An older stable build may require a separate reinstall. Keep your settings backup.</p>
 <h2>What you need</h2>
@@ -81,11 +81,12 @@ a{color:#a7ecff}footer{margin-top:2rem;border-top:1px solid #39425d;padding:1rem
 <p>Use <code>/ctx</code> or <code>/contextual</code> in game chat. Open <code>/ctx about</code> to search these shortcuts.</p>
 <p><strong>Windows and switching</strong></p>
 <ul>
-<li><code>/ctx</code> Open Contexts.</li>
+<li><code>/ctx</code> Open the Quick Switcher, just like Dalamud's Open button.</li>
+<li><code>/ctx config</code> Open the full configuration window, just like the Switcher gear or Dalamud's Settings button.</li>
 <li><code>/ctx contexts</code> Open Contexts.</li>
 <li><code>/ctx glam</code> Toggle the Glamours tab of the Switcher.</li>
 <li><code>/ctx glam off</code> End the glamour override for this visit.</li>
-<li><code>/ctx vfx</code> Toggle the Minion VFX tab of the Switcher.</li>
+<li><code>/ctx vfx</code> Toggle the VFX tab of the Switcher.</li>
 <li><code>/ctx overview</code> Open the Status page.</li>
 <li><code>/ctx profiles</code> Open Mod profiles.</li>
 <li><code>/ctx utilities</code> Open Tools and Diagnostics.</li>

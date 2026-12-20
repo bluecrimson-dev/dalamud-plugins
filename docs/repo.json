@@ -26,9 +26,9 @@
         "LastUpdate":  "1797617534",
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "TestingAssemblyVersion":  "1.0.1.2",
+        "TestingAssemblyVersion":  "1.0.1.116",
         "TestingDalamudApiLevel":  15,
-        "DownloadLinkTesting":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.0.1.2/Contextual.zip",
-        "TestingChangelog":  "Keep active effects through brief redraws, recheck companion identity during placement, and limit background mod scans."
+        "DownloadLinkTesting":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.0.1.116/Contextual.zip",
+        "TestingChangelog":  "See your current glamour in the Quick Switcher, including gear matches outside the context list. Restore your previous outfit when a glamour context ends, preserving manual changes. Reapply Glamourer automation when no wardrobe is active. Use the title-bar gear for the full window or keep the Switcher open between contexts in Preferences. Use Anywhere to activate glamours and mod profiles by character, job, weather or schedule. Reapply the active look after a job change. Ward furniture can load without interrupting Anywhere outfits. Venue rules take priority at the property. Keep indoor effects in place while walking around large houses, recover from brief redraws, and include the build number in diagnostics."
     }
 ]
