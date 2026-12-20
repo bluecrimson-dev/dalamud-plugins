@@ -3,7 +3,7 @@
         "Author":  "Elayna",
         "Name":  "Contextual",
         "InternalName":  "Contextual",
-        "AssemblyVersion":  "1.0.0.0",
+        "AssemblyVersion":  "1.0.1.116",
         "Description":  "Set a wardrobe for each venue. Wear a favorite Glamourer design automatically when you arrive, or switch between the looks you picked for that location. Tailor your choices by character, job, weather, or time of day. Load Penumbra furniture mods before you enter a house or as soon as you reach the ward.",
         "Punchline":  "Switch glamours by location and load furniture mods before entry.",
         "ApplicableVersion":  "any",
@@ -19,16 +19,12 @@
                      "minions"
                  ],
         "RepoUrl":  "https://github.com/bluecrimson-dev/dalamud-plugins",
-        "Changelog":  "Context-based glamour switching, optional entry looks, early furniture loading and shared settings across clients.",
-        "IconUrl":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.0.0.0/icon.png",
-        "DownloadLinkInstall":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.0.0.0/Contextual.zip",
-        "DownloadLinkUpdate":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.0.0.0/Contextual.zip",
-        "LastUpdate":  "1797617534",
+        "Changelog":  "See your current glamour in the Quick Switcher, including gear matches outside the context list. Restore your previous outfit when a glamour context ends, preserving manual changes. Reapply Glamourer automation when no wardrobe is active. Use the title-bar gear for the full window or keep the Switcher open between contexts in Preferences. Use Anywhere to activate glamours and mod profiles by character, job, weather or schedule. Reapply the active look after a job change. Ward furniture can load without interrupting Anywhere outfits. Venue rules take priority at the property. Keep indoor effects in place while walking around large houses, recover from brief redraws, and include the build number in diagnostics.",
+        "DownloadLinkInstall":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.0.1.116/Contextual.zip",
+        "DownloadLinkUpdate":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.0.1.116/Contextual.zip",
+        "IconUrl":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.0.1.116/icon.png",
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "TestingAssemblyVersion":  "1.0.1.116",
-        "TestingDalamudApiLevel":  15,
-        "DownloadLinkTesting":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.0.1.116/Contextual.zip",
-        "TestingChangelog":  "See your current glamour in the Quick Switcher, including gear matches outside the context list. Restore your previous outfit when a glamour context ends, preserving manual changes. Reapply Glamourer automation when no wardrobe is active. Use the title-bar gear for the full window or keep the Switcher open between contexts in Preferences. Use Anywhere to activate glamours and mod profiles by character, job, weather or schedule. Reapply the active look after a job change. Ward furniture can load without interrupting Anywhere outfits. Venue rules take priority at the property. Keep indoor effects in place while walking around large houses, recover from brief redraws, and include the build number in diagnostics."
+        "LastUpdate":  "1797799430"
     }
 ]
