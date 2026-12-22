@@ -1,7 +1,7 @@
 name: Refresh plugin downloads
 on:
   schedule:
-    - cron: '17 4 * * *'
+    - cron: '2,17,32,47 * * * *'
   workflow_dispatch:
   push:
     branches: [main]

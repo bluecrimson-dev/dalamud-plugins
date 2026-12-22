@@ -22,7 +22,7 @@ Add the repository once. Dalamud uses the same feed for updates.
 
 ## Download counts
 
-The feed shows the total number of ZIP downloads recorded by GitHub Releases for each plugin. This includes new installations, updates, testing builds and repeat downloads. The count refreshes daily. Downloads from older GitHub Pages links are excluded. Contextual tracking starts with version 1.1.1 (build 134).
+The feed shows the total number of ZIP downloads recorded by GitHub Releases for each plugin. This includes new installations, updates, testing builds and repeat downloads. GitHub Actions checks the counts every 15 minutes and updates the feed when they change. Downloads from older GitHub Pages links are excluded. Contextual tracking starts with version 1.1.1 (build 134).
 
 ## Support
 
