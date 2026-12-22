@@ -20,7 +20,7 @@
         ],
         "RepoUrl": "https://github.com/bluecrimson-dev/dalamud-plugins",
         "Changelog": "Contextual 1.1.1 — Preferences\n\nImprovements\n- Context automation is enabled by default on new installations. Existing and imported settings are preserved.\n- Clearing Diagnostics also dismisses old Quick Switcher warnings.\n- Renamed Manual effect switching to Minion Effects in Settings > Preferences.",
-        "DownloadCount": 2,
+        "DownloadCount": 4,
         "DownloadLinkInstall": "https://github.com/bluecrimson-dev/dalamud-plugins/releases/download/contextual-v1.1.1.134/Contextual.zip",
         "DownloadLinkUpdate": "https://github.com/bluecrimson-dev/dalamud-plugins/releases/download/contextual-v1.1.1.134/Contextual.zip",
         "IconUrl": "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.1.1.134/icon.png",
