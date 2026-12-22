@@ -3,7 +3,7 @@
         "Author":  "Elayna",
         "Name":  "Contextual",
         "InternalName":  "Contextual",
-        "AssemblyVersion":  "1.1.0.132",
+        "AssemblyVersion":  "1.1.1.134",
         "Description":  "Set a wardrobe for each venue. Wear a favorite Glamourer design automatically when you arrive, or switch between the looks you picked for that location. Tailor your choices by character, job, weather, or time of day. Load Penumbra furniture mods before you enter a house or as soon as you reach the ward.",
         "Punchline":  "Switch glamours by location and load furniture mods before entry.",
         "ApplicableVersion":  "any",
@@ -19,16 +19,12 @@
                      "minions"
                  ],
         "RepoUrl":  "https://github.com/bluecrimson-dev/dalamud-plugins",
-        "Changelog":  "Contextual 1.1.0 — Locations \u0026 Groups\n\nNew features\n- Assign multiple locations to a single context.\n- Create reusable location groups, such as your favourite venues.\n- Support for entire housing districts, multiple wards and regular zones.\n- Restrict locations to specific worlds or match any world.\n- Save favourite locations with custom names for easy reuse.\n- Add your current location to a group directly from the Quick Switcher.\n- Automatically select a random linked glamour when a context activates, avoiding consecutive repeats.\n\nImprovements\n- Redesigned location picker with searchable selections and grouped zone variants.\n- More specific locations take priority over broader matches.\n- Improved navigation, context list readability and button layouts.\n- Protection against accidentally losing unsaved changes.\n- Improved warning indicators and tooltips.\n\nImportant\nExisting contexts and settings are preserved. A configuration backup is created automatically before upgrading to the new format. If you run multiple game clients, update all clients to 1.1.0 before using the new location features.",
-        "DownloadLinkInstall":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.1.0.132/Contextual.zip",
-        "DownloadLinkUpdate":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.1.0.132/Contextual.zip",
-        "IconUrl":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.1.0.132/icon.png",
+        "Changelog":  "Contextual 1.1.1 — Preferences\n\nImprovements\n- Context automation is enabled by default on new installations. Existing and imported settings are preserved.\n- Clearing Diagnostics also dismisses old Quick Switcher warnings.\n- Renamed Manual effect switching to Minion Effects in Settings \u003e Preferences.",
+        "DownloadLinkInstall":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.1.1.134/Contextual.zip",
+        "DownloadLinkUpdate":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.1.1.134/Contextual.zip",
+        "IconUrl":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.1.1.134/icon.png",
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "LastUpdate":  "1797962289",
-        "TestingAssemblyVersion":  "1.1.1.134",
-        "TestingDalamudApiLevel":  15,
-        "DownloadLinkTesting":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.1.1.134/Contextual.zip",
-        "TestingChangelog":  "Contextual 1.1.1 — Preferences\n\nImprovements\n- Context automation is enabled by default on new installations. Existing and imported settings are preserved.\n- Clearing Diagnostics also dismisses old Quick Switcher warnings.\n- Renamed Manual effect switching to Minion Effects in Settings \u003e Preferences."
+        "LastUpdate":  "1797963999"
     }
 ]
