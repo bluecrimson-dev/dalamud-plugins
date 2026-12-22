@@ -1,31 +1,31 @@
 [
     {
-        "Author":  "Elayna",
-        "Name":  "Contextual",
-        "InternalName":  "Contextual",
-        "AssemblyVersion":  "1.1.1.134",
-        "Description":  "Set a wardrobe for each venue. Wear a favorite Glamourer design automatically when you arrive, or switch between the looks you picked for that location. Tailor your choices by character, job, weather, or time of day. Load Penumbra furniture mods before you enter a house or as soon as you reach the ward.",
-        "Punchline":  "Switch glamours by location and load furniture mods before entry.",
-        "ApplicableVersion":  "any",
-        "DalamudApiLevel":  15,
-        "LoadRequiredState":  0,
-        "LoadSync":  false,
-        "Tags":  [
-                     "penumbra",
-                     "automation",
-                     "housing",
-                     "profiles",
-                     "glamour",
-                     "minions"
-                 ],
-        "RepoUrl":  "https://github.com/bluecrimson-dev/dalamud-plugins",
-        "Changelog":  "Contextual 1.1.1 — Preferences\n\nImprovements\n- Context automation is enabled by default on new installations. Existing and imported settings are preserved.\n- Clearing Diagnostics also dismisses old Quick Switcher warnings.\n- Renamed Manual effect switching to Minion Effects in Settings \u003e Preferences.",
-        "DownloadCount":  0,
-        "DownloadLinkInstall":  "https://github.com/bluecrimson-dev/dalamud-plugins/releases/download/contextual-v1.1.1.134/Contextual.zip",
-        "DownloadLinkUpdate":  "https://github.com/bluecrimson-dev/dalamud-plugins/releases/download/contextual-v1.1.1.134/Contextual.zip",
-        "IconUrl":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.1.1.134/icon.png",
-        "IsHide":  false,
-        "IsTestingExclusive":  false,
-        "LastUpdate":  "1797963999"
+        "Author": "Elayna",
+        "Name": "Contextual",
+        "InternalName": "Contextual",
+        "AssemblyVersion": "1.1.1.134",
+        "Description": "Set a wardrobe for each venue. Wear a favorite Glamourer design automatically when you arrive, or switch between the looks you picked for that location. Tailor your choices by character, job, weather, or time of day. Load Penumbra furniture mods before you enter a house or as soon as you reach the ward.",
+        "Punchline": "Switch glamours by location and load furniture mods before entry.",
+        "ApplicableVersion": "any",
+        "DalamudApiLevel": 15,
+        "LoadRequiredState": 0,
+        "LoadSync": false,
+        "Tags": [
+            "penumbra",
+            "automation",
+            "housing",
+            "profiles",
+            "glamour",
+            "minions"
+        ],
+        "RepoUrl": "https://github.com/bluecrimson-dev/dalamud-plugins",
+        "Changelog": "Contextual 1.1.1 — Preferences\n\nImprovements\n- Context automation is enabled by default on new installations. Existing and imported settings are preserved.\n- Clearing Diagnostics also dismisses old Quick Switcher warnings.\n- Renamed Manual effect switching to Minion Effects in Settings > Preferences.",
+        "DownloadCount": 2,
+        "DownloadLinkInstall": "https://github.com/bluecrimson-dev/dalamud-plugins/releases/download/contextual-v1.1.1.134/Contextual.zip",
+        "DownloadLinkUpdate": "https://github.com/bluecrimson-dev/dalamud-plugins/releases/download/contextual-v1.1.1.134/Contextual.zip",
+        "IconUrl": "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.1.1.134/icon.png",
+        "IsHide": false,
+        "IsTestingExclusive": false,
+        "LastUpdate": "1797963999"
     }
 ]
