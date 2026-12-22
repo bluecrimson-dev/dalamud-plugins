@@ -26,9 +26,9 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "LastUpdate":  "1797799430",
-        "TestingAssemblyVersion":  "1.1.0.129",
+        "TestingAssemblyVersion":  "1.1.0.131",
         "TestingDalamudApiLevel":  15,
-        "DownloadLinkTesting":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.1.0.129/Contextual.zip",
+        "DownloadLinkTesting":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.1.0.131/Contextual.zip",
         "TestingChangelog":  "Contextual 1.1.0 — Locations \u0026 Groups\n\nNew features\n- Assign multiple locations to a single context.\n- Create reusable location groups, such as your favourite venues.\n- Support for entire housing districts, multiple wards and regular zones.\n- Restrict locations to specific worlds or match any world.\n- Save favourite locations with custom names for easy reuse.\n- Add your current location to a group directly from the Quick Switcher.\n- Automatically select a random linked glamour when a context activates, avoiding consecutive repeats.\n\nImprovements\n- Redesigned location picker with searchable selections and grouped zone variants.\n- More specific locations take priority over broader matches.\n- Improved navigation, context list readability and button layouts.\n- Protection against accidentally losing unsaved changes.\n- Improved warning indicators and tooltips.\n\nImportant\nExisting contexts and settings are preserved. A configuration backup is created automatically before upgrading to the new format. If you run multiple game clients, update all clients to 1.1.0 before using the new location features."
     }
 ]
