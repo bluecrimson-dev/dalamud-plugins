@@ -43,4 +43,3 @@ jobs:
           fi
           # A push by the Actions bot does not trigger a branch-based Pages build.
           gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
-          fi
