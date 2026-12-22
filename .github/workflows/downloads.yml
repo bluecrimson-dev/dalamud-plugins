@@ -1,0 +1,46 @@
+name: Refresh plugin downloads
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/repo.json'
+      - '.github/scripts/downloads.py'
+      - '.github/workflows/downloads.yml'
+
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: plugin-download-counts
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Count published ZIP downloads across all releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 -B .github/scripts/test_downloads.py
+          gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100" > "$RUNNER_TEMP/releases.json"
+          python3 .github/scripts/downloads.py "$RUNNER_TEMP/releases.json"
+          if ! git diff --quiet -- docs/repo.json; then
+            git config --local user.name 'github-actions[bot]'
+            git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Refresh plugin download counts" -- docs/repo.json SHA256SUMS
+            git push origin HEAD:main
+          elif [[ "$GITHUB_EVENT_NAME" != workflow_dispatch ]]; then
+            exit 0
+          fi
+          # A push by the Actions bot does not trigger a branch-based Pages build.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          fi

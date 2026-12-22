@@ -20,6 +20,10 @@ Add the repository once. Dalamud uses the same feed for updates.
 | --- | --- | --- |
 | <img src="docs/contextual/v1.0.0.0/icon.png" width="32" alt=""> **Contextual** | Switch between venue-specific glamours and load furniture mods before you arrive. | [Contextual guide](https://bluecrimson-dev.github.io/dalamud-plugins/contextual/) |
 
+## Download counts
+
+The feed shows the total number of ZIP downloads recorded by GitHub Releases for each plugin. This includes new installations, updates, testing builds and repeat downloads. The count refreshes daily. Downloads from older GitHub Pages links are excluded. Contextual tracking starts with version 1.1.1 (build 134).
+
 ## Support
 
 [Browse the plugin directory](https://bluecrimson-dev.github.io/dalamud-plugins/) or [report an issue](https://github.com/bluecrimson-dev/dalamud-plugins/issues). Include the plugin name, version and steps to reproduce the problem. Remove private details from logs before sharing them.
