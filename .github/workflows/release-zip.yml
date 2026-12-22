@@ -27,6 +27,8 @@ jobs:
           archive="${files[0]}"
           name="$(basename "$archive" .zip)"
           [[ "${name,,}" == "$plugin" ]]
-          sha256sum --check --strict SHA256SUMS
-          grep -Fxq "$(sha256sum "$archive" | tr 'a-f' 'A-F' | cut -c1-64)  $archive" SHA256SUMS
+          tr -d '\r' < SHA256SUMS > "$RUNNER_TEMP/checksums"
+          sha256sum --check --strict "$RUNNER_TEMP/checksums"
+          digest="$(sha256sum "$archive" | cut -c1-64)"
+          grep -Fxq "${digest^^}  $archive" "$RUNNER_TEMP/checksums"
           gh release create "$tag" "$archive" --verify-tag --title "$name ${version%.*} (build ${version##*.})" --notes "Versioned download for the Dalamud plugin feed. See https://bluecrimson-dev.github.io/dalamud-plugins/$plugin/ for installation instructions."
