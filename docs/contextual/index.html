@@ -28,26 +28,45 @@ h2 + p { white-space: pre-line; }
 </style>
 <main>
 <p><a href="../">&larr; All plugins</a></p>
-<header><img alt="" src="v1.1.1.134/icon.png"><div><h1>Contextual</h1><div class="author">by Elayna</div><small>Stable Version 1.1.1</small></div></header>
-<p class="intro">Switch between glamours that fit the occasion. Load a venue's furniture mods before you walk through the door.</p>
-<nav><a href="#install">Installation</a> &middot; <a href="#priority">Context priorities</a> &middot; <a href="#commands">Chat commands</a></nav>
+<header><img alt="" src="v1.1.1.134/icon.png"><div><h1>Contextual</h1><div class="author">by Elayna</div><small>Stable Version 1.1.1</small><small>Testing 1.2.0.175</small></div></header>
+<p class="intro">Contextual works with the plugins you already use to change your character's outfit, title and statuses based on location, job, weather or time of day. You can also load a venue's furniture mods before you walk through the door.</p>
+<nav><a href="#install">Installation</a> &middot; <a href="#priority">Context priorities</a> &middot; <a href="#commands">Chat commands</a> &middot; <a href="#clients">Multiple game clients</a></nav>
 <h2>Dress for the occasion</h2>
 <p>Create a context for each example. Set its location and conditions, then link a Glamourer design under <strong>Actions &gt; Glamours</strong> and select it under <strong>On entry</strong>. The design applies when that context becomes the active glamour context, even if the weather or time changes during your visit.</p>
 <ul>
 <li><strong>Club outfit.</strong> Choose the club's exact address and set <strong>Area</strong> to <strong>Both</strong>. Wear your club outfit as soon as you arrive on the premises.</li>
-<li><strong>Raincoat outside.</strong> At the same address, set <strong>Area</strong> to <strong>Yard</strong> and choose <strong>Rain</strong> under <strong>Weather &amp; Schedule</strong>. Your raincoat applies only while you are outside in that yard and it is raining.</li>
+<li><strong>Raincoat outside.</strong> At the same address, set <strong>Area</strong> to <strong>Yard</strong> and choose <strong>Rain</strong> under <strong>Weather</strong>. Your raincoat applies only while you are outside in that yard and it is raining.</li>
 <li><strong>Pajamas at home.</strong> Choose your home address, set <strong>Area</strong> to <strong>Interior</strong> and set <strong>Eorzea hours</strong> to <strong>22:00 to 06:00</strong>. Use <strong>Local hours</strong> instead if you prefer your own bedtime.</li>
 </ul>
 <p>Enable each context and turn on context automation in Preferences. You can also filter by character or job.</p>
 <h2>Switch between a venue's looks</h2>
-<p>Link your dance outfit, formalwear and casual look to the club context. Open <code>/ctx glam</code> to see only the designs linked to the active glamour context. Click a name to change immediately. Leave <strong>On entry</strong> off for manual selection, or choose <strong>Turn off</strong> to end the override for this visit.</p>
+<p>Link your dance outfit, formalwear and casual look to the club context. Use <code>/ctx</code> to open the Quick Switcher. The <strong>Glamours</strong> tab shows the designs linked to the active wardrobe. Click a name to change immediately. Leave the automatic outfit unset for manual selection. <strong>Turn off</strong> ends the outfit override for this visit. Context-wide Moodles and titles still apply.</p>
+<h2>One name for each place</h2>
+<p>In <strong>Library &gt; Locations &gt; Places</strong>, search for an address or venue name. Select it to see which contexts and groups use it. Rename the venue once and the new name appears everywhere in your shared settings. The address, including its world, identifies the venue.</p>
+<p>Star a place to put it first in the picker under Favorites. Unstarring keeps its name. If an address had several names, look for <strong>Review names</strong> and choose one or enter a new name. Removing a venue from a group leaves its name and favorite intact.</p>
+<p>To remove a venue everywhere, select it in <strong>Places</strong> and click the trash button. Review the affected contexts and groups before confirming. If a context has no locations or group links left, it switches off and resets to Anywhere. Empty groups stay linked and match nowhere.</p>
+<p>Use <strong>Groups</strong> on the same screen to collect venues under one name, such as Clubbing. Link that group under <strong>Contexts &gt; Conditions &gt; Location</strong>. A visit to any member can activate the context.</p>
+<h2>Find named plots on the map</h2>
+<p>Open the full map outdoors in a housing ward. Hover over a marked plot to see the address and its groups. Gold stars mark favorites. The map shows regular plots in the current world and ward for the division on screen. Check <strong>Settings &gt; Preferences &gt; Map overlay</strong> for filters and hover-only labels.</p>
+<h2>Share locations</h2>
+<p>In <strong>Library &gt; Locations &gt; Share</strong>, select places or choose an entire group. Review the addresses for private homes before copying. The clipboard contains location rules, shared names and the optional group name. Outfits and automation stay private.</p>
+<p>Select <strong>Import from clipboard</strong> and review the list. Save it as a new group or add the places to Favorites. Contextual keeps existing local names and skips duplicate destinations. A new group only affects automation once you link it to a context.</p>
 <h2 id="priority">When contexts overlap</h2>
-<p>Put <strong>Raincoat</strong> above <strong>Club</strong> using <strong>Up</strong> in the context list. Both match in the rainy yard. The raincoat wins the glamour tie, while the club's furniture profile can stay active. When you go inside or the rain stops, <strong>Club</strong> takes over again. Extra conditions filter matches without raising their priority.</p>
+<p>A more specific location gets first choice. The usual order is exact address, ward, housing district, zone, then Anywhere. At the same level, a world-specific match beats an unrestricted one. Use the up and down arrows to break ties. Extra conditions such as weather filter matches without raising their priority.</p>
+<p>For example, put <strong>Raincoat</strong> above <strong>Club</strong> at the same address. Both match in the rainy yard. The raincoat wins the glamour tie while the club can still supply its furniture. When you go inside or the rain stops, the club outfit takes over again.</p>
+<p><strong>Actions &gt; Stop lower-priority contexts</strong> blocks all lower automatic contexts, even for actions you leave empty. Leave it off to combine actions. A property that is only preloading furniture in the ward can block later ward preloads, but your Anywhere rules keep running. Manual profiles are independent.</p>
 <ul>
-<li><strong>Glamours</strong> use one matching context with linked designs. Exact address wins over size and layout, then house size alone. List order breaks ties. The Switcher shows that context's list. Minion effects independently use the first matching exact address with linked effects.</li>
-<li><strong>Mod profiles</strong> can combine. For the same mod in the same collection, one whole entry wins. Interior takes precedence over Estate, then Ward. Within a timing, location specificity and list order break ties.</li>
-<li><strong>Stop lower-priority contexts</strong> under <strong>Actions</strong> blocks lower automatic matches, even for actions left empty. A ward-only match blocks later ward preloads but keeps Anywhere active until you reach the property. Contexts rank by their strongest current match (Interior, Estate, Ward), then location specificity and list order. Keep this off on <strong>Raincoat</strong> if you want <strong>Club</strong> to keep supplying furniture. Manual profiles are independent.</li>
+<li><strong>Mod profiles</strong> combine different mods. For the same mod in the same Penumbra collection, one whole entry wins, including its options. Interior beats Estate, then Ward, then broader matches.</li>
+<li><strong>Glamours</strong> use one wardrobe for the Switcher, the default outfit and Random. The most specific matching context with linked designs supplies the whole list, even if it has no automatic outfit. If Anywhere has a casual look and Club has its own designs, link the casual look to Club too if you want to select it there. A context with no designs lets another matching wardrobe take over.</li>
+<li><strong>Moodles</strong> combine one status at a time. If Anywhere enables Coffee and Club enables Guest, you get both. To hide only Coffee at the club, set Coffee to <strong>Disable</strong> there. <strong>Preserve</strong> leaves the decision to other rules. The highest-priority explicit choice wins for each Moodle. Within a context, a linked outfit can override its defaults.</li>
+<li><strong>Honorific</strong> shows one title. An active outfit title wins. Otherwise the highest-priority context with a title supplies it. Choosing <strong>No override</strong> leaves room for a lower context's title.</li>
+<li><strong>Minion effects</strong> use the first eligible exact address with linked effects. The Switcher filters that list for the current yard or interior.</li>
 </ul>
+<h2>When do I need a mod profile?</h2>
+<p><strong>For outfit-specific mods, it is recommended to use Glamourer's Mod Associations.</strong> In Glamourer, open Mod Associations for each design and choose which Penumbra mods to enable or disable. Contextual reads these settings when it applies the design. It cannot tell which mods an outfit needs from the equipped items alone.</p>
+<p>If a dress and a jacket replace the same chest piece, set the dress design to enable the dress mod and disable the jacket mod. Reverse those settings on the jacket design. Switching looks in Contextual then switches the mods too.</p>
+<p><strong>A mod profile applies to the whole context.</strong> If your designs have no associations, you can still enable clothing through a Contextual mod profile. The profile stays the same when you switch outfits in that context. This works well for a shared accessory, venue furniture, custom emotes or dances.</p>
+<p><strong>You can use both together.</strong> Keep outfit changes in Mod Associations and use the profile for shared mods. Avoid configuring the same mod in both places because a profile entry can override the design's choice. If your designs cover everything you need, leave Mod profile set to None.</p>
 <h2>Load furniture before it appears</h2>
 <p>As a guest, add the venue's furniture mods under <strong>Library &gt; Mod profiles</strong>. The game needs each mod active before it renders the furniture. Set <strong>Activation timing</strong> separately for each mod.</p>
 <ul>
@@ -68,7 +87,37 @@ h2 + p { white-space: pre-line; }
 Improvements
 - Context automation is enabled by default on new installations. Existing and imported settings are preserved.
 - Clearing Diagnostics also dismisses old Quick Switcher warnings.
-- Renamed Manual effect switching to Minion Effects in Settings &gt; Preferences.</p>
+- Renamed Manual effect switching to Minion Effects in Settings &gt; Preferences.</p><h2>Try Contextual 1.2.0.175</h2>
+<p>Contextual 1.2.0 — Outfit actions, locations &amp; schedules
+
+Glamours, Moodles &amp; Honorific
+- Set Moodles and a title for a whole context. Use the gear beside a linked glamour to override them for that outfit, including Random picks.
+- Choose Preserve, Enable or Disable for each Moodle. Copy an Honorific title or create your own with separate text and glow colours. Supporters can use animated gradients.
+- Hover over a glamour in the Quick Switcher to preview title and Moodle changes.
+- Pause a glamour to try temporary mod settings while keeping the outfit on. Resume restores the saved look.
+
+Places &amp; groups
+- Name or favourite a place once across all contexts and groups. Add a place to several groups directly from Places.
+- See named plots and favourites on the housing ward map. Choose always visible or hover-only labels.
+- Use Library &gt; Locations &gt; Import/Export to import Lifestream address books or paste a venue export. Save individual places, add to new or existing groups, or mark favourites.
+- Share selected places or a whole group through the clipboard.
+- Select multiple districts at once for Gridania, Ishgard, Limsa Lominsa or Ul&#39;dah.
+
+Schedules &amp; automation
+- Set one-time or yearly date ranges. Overnight schedules follow the starting day, so a Friday event can continue into Saturday.
+- Use Force context to test a saved context on one game client.
+- Check plugin compatibility under Status &gt; Integrations. In Preferences, control each automation separately and choose whether Contextual keeps its title active.
+- Conditional Penumbra options now follow your draft selections.
+
+Important
+If you run multiple game clients, update them all to 1.2.0 before saving changes. Contextual backs up shared settings before upgrading them.</p>
+<p>The testing build is optional. Back up your settings before trying it. Keep the same repository URL.</p>
+<ol>
+<li>Open <code>/xlsettings</code>, enable plugin testing builds under Experimental and save.</li>
+<li>In <code>/xlplugins</code>, opt into testing for Contextual and install the offered update.</li>
+<li>Check <code>/ctx about</code> for 1.2.0 (build 175). Include this version when reporting a problem.</li>
+</ol>
+<p>To stop receiving test updates, opt out for Contextual. An older stable build may require a separate reinstall. Keep your settings backup.</p>
 <h2>What you need</h2>
 <p>Use Glamourer for designs and Penumbra for mod profiles. Supply your own designs and mods.</p>
 <h2>Optional minion effects for owners</h2>
@@ -105,8 +154,15 @@ Improvements
 <li><code>/ctx vfx</code> Toggle the VFX tab of the Switcher.</li>
 </ul>
 </details>
-<h2>Your settings</h2>
-<p>Saved contexts and character filters stay on your computer. Clients using the same settings folder share saved changes. Review log excerpts for private details before sharing them.</p>
+<h2 id="clients">Running multiple game clients</h2>
+<p>Use the same Contextual version and Dalamud configuration folder in each game client. Saved contexts, profiles, location groups and preferences sync automatically. Each character keeps its own active overrides and Switcher selection.</p>
+<p>For example, you can edit a venue on one client and a different context on the other. Contextual merges both changes. If both clients edit the same context, Contextual asks which copy of the whole context to keep before saving over it.</p>
+<p>If a change has not appeared, finish or discard any open draft. Open <strong>Settings &gt; Preferences &gt; Shared settings</strong> at the bottom of the page and select <strong>Check now</strong>. These protections apply only to Contextual.</p>
+<p>Saved contexts and character filters stay on your computer. Review log excerpts for private details before sharing them.</p>
+<h2>How Contextual began</h2>
+<p>Contextual started with a simple goal for venue owners. When they entered a particular house, the plugin would enable the right visual effect, summon a stationary minion and position it where the effect belonged.</p>
+<p>The same idea worked for outfits. If arriving at a venue could trigger an effect, it could also put you in clubwear and bring up a shortlist of looks for that venue. Contextual grew into a character customization plugin that adapts to where you are, which job you're playing, the weather and the time of day.</p>
+<p>Contextual was never intended to replace existing plugins. Any overlap in functionality is purely coincidental.</p>
 <footer><span>Independent plugin &middot; Not affiliated with Square Enix</span><a href="https://github.com/bluecrimson-dev/dalamud-plugins">Project and support</a></footer>
 </main>
 <script>
