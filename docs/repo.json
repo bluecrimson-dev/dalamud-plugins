@@ -27,9 +27,9 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "LastUpdate":  "1797963999",
-        "TestingAssemblyVersion":  "1.2.0.175",
+        "TestingAssemblyVersion":  "1.2.0.177",
         "TestingDalamudApiLevel":  15,
-        "DownloadLinkTesting":  "https://github.com/bluecrimson-dev/dalamud-plugins/releases/download/contextual-v1.2.0.175/Contextual.zip",
+        "DownloadLinkTesting":  "https://github.com/bluecrimson-dev/dalamud-plugins/releases/download/contextual-v1.2.0.177/Contextual.zip",
         "TestingChangelog":  "Contextual 1.2.0 — Outfit actions, locations \u0026 schedules\n\nGlamours, Moodles \u0026 Honorific\n- Set Moodles and a title for a whole context. Use the gear beside a linked glamour to override them for that outfit, including Random picks.\n- Choose Preserve, Enable or Disable for each Moodle. Copy an Honorific title or create your own with separate text and glow colours. Supporters can use animated gradients.\n- Hover over a glamour in the Quick Switcher to preview title and Moodle changes.\n- Pause a glamour to try temporary mod settings while keeping the outfit on. Resume restores the saved look.\n\nPlaces \u0026 groups\n- Name or favourite a place once across all contexts and groups. Add a place to several groups directly from Places.\n- See named plots and favourites on the housing ward map. Choose always visible or hover-only labels.\n- Use Library \u003e Locations \u003e Import/Export to import Lifestream address books or paste a venue export. Save individual places, add to new or existing groups, or mark favourites.\n- Share selected places or a whole group through the clipboard.\n- Select multiple districts at once for Gridania, Ishgard, Limsa Lominsa or Ul\u0027dah.\n\nSchedules \u0026 automation\n- Set one-time or yearly date ranges. Overnight schedules follow the starting day, so a Friday event can continue into Saturday.\n- Use Force context to test a saved context on one game client.\n- Check plugin compatibility under Status \u003e Integrations. In Preferences, control each automation separately and choose whether Contextual keeps its title active.\n- Conditional Penumbra options now follow your draft selections.\n\nImportant\nIf you run multiple game clients, update them all to 1.2.0 before saving changes. Contextual backs up shared settings before upgrading them."
     }
 ]
