@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Contextual by Elayna</title>
-<link rel="icon" href="v1.2.0.197/icon.png">
+<link rel="icon" href="v1.2.1.204/icon.png">
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:radial-gradient(ellipse at 12% 0%,#252043,transparent 65%),#0b1020;color:#f5f4ff;font:17px/1.6 system-ui,sans-serif}
@@ -28,7 +28,7 @@ h2 + p { white-space: pre-line; }
 </style>
 <main>
 <p><a href="../">&larr; All plugins</a></p>
-<header><img alt="" src="v1.2.0.197/icon.png"><div><h1>Contextual</h1><div class="author">by Elayna</div><small>Stable Version 1.2.0</small></div></header>
+<header><img alt="" src="v1.2.1.204/icon.png"><div><h1>Contextual</h1><div class="author">by Elayna</div><small>Stable Version 1.2.1</small></div></header>
 <p class="intro">Give each venue its own wardrobe, switch to a raincoat outdoors or wear pajamas at home after dark. Contextual works with Glamourer, Penumbra, Moodles and Honorific to change your outfit, mods, statuses and title when your conditions match.</p>
 <p>A <strong>context</strong> pairs conditions with actions. You choose when it applies and what it changes. Open <code>/ctx config</code> to set one up, or <code>/ctx</code> to switch looks. Guests can also load a venue's furniture mods before they enter.</p>
 <nav><a href="#install">Installation</a> &middot; <a href="#priority">Context priorities</a> &middot; <a href="#commands">Chat commands</a> &middot; <a href="#clients">Multiple game clients</a></nav>
@@ -61,14 +61,14 @@ h2 + p { white-space: pre-line; }
 <p>Review the selected addresses. Choose <strong>Individual places</strong>, add them to an existing group or create a group. Existing local names are kept. Adding a place to a linked group can activate its contexts immediately.</p>
 <p>On the <strong>Export</strong> tab, choose <strong>Selected places</strong> or <strong>Whole group</strong>. Check for private addresses before copying. The clipboard includes location rules, shared names and the optional group name. Outfits and automation stay private. Recipients can use <strong>Import from clipboard</strong>.</p>
 <h2 id="priority">When contexts overlap</h2>
-<p>A more specific location gets first choice. The usual order is exact address, ward, housing district, zone, then Anywhere. At the same level, a world-specific match beats an unrestricted one. Use the up and down arrows to break ties. Extra conditions such as weather filter matches without raising their priority.</p>
-<p>For example, put <strong>Raincoat</strong> above <strong>Club</strong> at the same address. Both match in the rainy yard. The raincoat wins the glamour tie while the club can still supply its furniture. When you go inside or the rain stops, the club outfit takes over again.</p>
+<p>Contextual checks matching rows from top to bottom. Use the arrows to put your preferred context first. An exact address no longer takes priority automatically. For example, put a Character Select+ persona above a venue to keep its wardrobe there.</p>
+<p>For example, put <strong>Raincoat</strong> above <strong>Club</strong> at the same address. Both match in the rainy yard. The raincoat takes priority while the club can still supply its furniture. When you go inside or the rain stops, the club outfit takes over again.</p>
 <p><strong>Actions &gt; Stop lower-priority contexts</strong> blocks all lower automatic contexts, even for actions you leave empty. Leave it off to combine actions. A property that is only preloading furniture in the ward can block later ward preloads, but your Anywhere rules keep running. Manual profiles are independent.</p>
 <ul>
-<li><strong>Mod profiles</strong> combine different mods. For the same mod in the same Penumbra collection, one whole entry wins, including its options. Interior beats Estate, then Ward, then broader matches.</li>
-<li><strong>Glamours</strong> use one wardrobe for the Switcher, the default outfit and Random. The most specific matching context with linked designs supplies the whole list, even if it has no automatic outfit. If Anywhere has a casual look and Club has its own designs, link the casual look to Club too if you want to select it there. A context with no designs lets another matching wardrobe take over.</li>
+<li><strong>Mod profiles</strong> combine different mods. For the same mod in the same Penumbra collection, one whole entry wins, including its options. The first eligible row supplies that entry. Ward, Estate and Interior still control when furniture loads.</li>
+<li><strong>Glamours</strong> use one wardrobe for the Switcher, the default outfit and Random. The first matching context with linked designs supplies the whole list, even if it has no automatic outfit. If Club is above Anywhere and you want to keep a casual Anywhere look available at the club, link that design to Club too. A context with no designs lets another matching wardrobe take over.</li>
 <li><strong>Moodles</strong> combine one status at a time. If Anywhere enables Coffee and Club enables Guest, you get both. To hide only Coffee at the club, set Coffee to <strong>Disable</strong> there. <strong>Preserve</strong> leaves the decision to other rules. The highest-priority explicit choice wins for each Moodle. Within a context, a linked outfit can override its defaults.</li>
-<li><strong>Honorific</strong> shows one title. An active outfit title wins. Otherwise the highest-priority context with a title supplies it. Choosing <strong>No override</strong> leaves room for a lower context's title.</li>
+<li><strong>Honorific</strong> shows one title. The first matching row with a title wins. An active outfit can override the title within its own row. Choosing <strong>No override</strong> leaves room for a lower context's title.</li>
 <li><strong>Minion effects</strong> use the first eligible exact address with linked effects. The Switcher filters that list for the current yard or interior.</li>
 </ul>
 <h2>When do I need a mod profile?</h2>
@@ -92,27 +92,25 @@ h2 + p { white-space: pre-line; }
 <li>Open the plugin installer with <code>/xlplugins</code>. Search for Contextual and install it. Use the same installer for updates.</li>
 <li>Open <code>/ctx contexts</code> and choose <strong>Tutorial &rarr; First venue</strong>. Check the box beside the context name, then check <strong>Status &gt; Integrations</strong> if an action is unavailable.</li>
 </ol>
-<h2>Stable release</h2><p>Contextual 1.2.0 — Outfit actions, places and schedules
+<h2>Stable release</h2><p>Contextual 1.2.1 — Character Select+ and Switcher preferences
 
-Glamours, Moodles and Honorific
-- Set Moodles and a title for a whole context, then override them for individual outfits. Hover over a design in the Quick Switcher to preview the changes.
-- Choose Preserve, Enable or Disable for each Moodle. Copy a title from Honorific or create one with custom colors and glow. Animated gradients are available with Honorific supporter features.
-- Use the crown to hand title control back to Honorific for this visit. Use the open lock to resume.
-- Pause a glamour to try temporary Penumbra settings while keeping the outfit on. Conditional options follow your selections. Resume restores the saved look.
+Context priority
+- Matching contexts now run from top to bottom. Lower rows can still supply other actions unless you enable Stop lower-priority contexts.
+- Upgrading from 1.2.0? Exact addresses no longer win automatically. Check your context order. For example, move a venue above Anywhere if you want its wardrobe to win there.
 
-Places and groups
-- Name a place once across contexts, groups and favorites. See named plots on the housing map and add a place to several groups.
-- Import Lifestream address books or paste a shared address. Save places individually or add them to a new or existing group. Export selected places or a whole group.
-- Select the districts of Gridania, Ishgard, Limsa Lominsa or Ul&#39;dah together.
+Character conditions
+- Choose one or more Character Select+ characters under Conditions &gt; Character. Combine them with your FFXIV character and job. Missing or duplicate names cannot trigger a context.
+- Check Character Select+ availability under Status &gt; Integrations.
 
-Schedules and automation
-- Set one-time or yearly date ranges. A Friday event can run past midnight without selecting Saturday.
-- Control each automation separately in Preferences. Check plugin compatibility under Status &gt; Integrations.
-- Force a context on one client to test it. Hover over the active Switcher tab to see which contexts supply each action.
-- Adjust Switcher opacity in Preferences. Hover over the window for full visibility.
+Glamours
+- When On activation or On entry is Off, a new hint explains that linked glamours are available only in the Switcher. Choose a design or Random to equip one automatically.
 
-Multiple game clients
-Update all clients to 1.2.0 before saving changes. Contextual backs up shared settings before upgrading them. If edits conflict, the review opens automatically and identifies changed Moodles.</p>
+Quick Switcher
+- Choose Per context, Manual only or Always visible in Preferences. Manual only keeps automatic actions running quietly.
+- With Glamours and VFX both disabled, /ctx and Open go straight to configuration.
+
+Shared settings
+- Update both clients before saving a Character Select+ condition or selecting Manual only.</p>
 <h2>What you need</h2>
 <p>Use Glamourer for designs, Penumbra for mods, Moodles for statuses and Honorific for titles. Supply your own designs and mods. You can turn each automation on or off under <strong>Settings &gt; Preferences</strong>.</p>
 <h2>Optional minion effects for owners</h2>
