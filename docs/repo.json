@@ -1,31 +1,31 @@
 [
     {
-        "Author":  "Elayna",
-        "Name":  "Contextual",
-        "InternalName":  "Contextual",
-        "AssemblyVersion":  "1.2.1.204",
-        "Description":  "Dress for a night at your favorite club, put on a raincoat outdoors or change into pajamas at home after dark. Let Contextual apply a Glamourer design automatically or pick from a wardrobe for the occasion in the Quick Switcher. Pair outfits with Moodles and Honorific titles. Tailor each rule by character, job, location, weather or schedule. Visiting a venue with custom furniture? Load its Penumbra mods before you enter.",
-        "Punchline":  "Match your glamour, Moodles and title to where you are and what you\u0027re doing.",
-        "ApplicableVersion":  "any",
-        "DalamudApiLevel":  15,
-        "LoadRequiredState":  0,
-        "LoadSync":  false,
-        "Tags":  [
-                     "penumbra",
-                     "automation",
-                     "housing",
-                     "profiles",
-                     "glamour",
-                     "minions"
-                 ],
-        "RepoUrl":  "https://github.com/bluecrimson-dev/dalamud-plugins",
-        "Changelog":  "Contextual 1.2.1 — Character Select+ and Switcher preferences\n\nContext priority\n- Matching contexts now run from top to bottom. Lower rows can still supply other actions unless you enable Stop lower-priority contexts.\n- Upgrading from 1.2.0? Exact addresses no longer win automatically. Check your context order. For example, move a venue above Anywhere if you want its wardrobe to win there.\n\nCharacter conditions\n- Choose one or more Character Select+ characters under Conditions \u003e Character. Combine them with your FFXIV character and job. Missing or duplicate names cannot trigger a context.\n- Check Character Select+ availability under Status \u003e Integrations.\n\nGlamours\n- When On activation or On entry is Off, a new hint explains that linked glamours are available only in the Switcher. Choose a design or Random to equip one automatically.\n\nQuick Switcher\n- Choose Per context, Manual only or Always visible in Preferences. Manual only keeps automatic actions running quietly.\n- With Glamours and VFX both disabled, /ctx and Open go straight to configuration.\n\nShared settings\n- Update both clients before saving a Character Select+ condition or selecting Manual only.",
-        "DownloadLinkInstall":  "https://github.com/bluecrimson-dev/dalamud-plugins/releases/download/contextual-v1.2.1.204/Contextual.zip",
-        "DownloadLinkUpdate":  "https://github.com/bluecrimson-dev/dalamud-plugins/releases/download/contextual-v1.2.1.204/Contextual.zip",
-        "IconUrl":  "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.2.1.204/icon.png",
-        "IsHide":  false,
-        "IsTestingExclusive":  false,
-        "LastUpdate":  "1798583828",
-        "DownloadCount":  30
+        "Author": "Elayna",
+        "Name": "Contextual",
+        "InternalName": "Contextual",
+        "AssemblyVersion": "1.2.1.204",
+        "Description": "Dress for a night at your favorite club, put on a raincoat outdoors or change into pajamas at home after dark. Let Contextual apply a Glamourer design automatically or pick from a wardrobe for the occasion in the Quick Switcher. Pair outfits with Moodles and Honorific titles. Tailor each rule by character, job, location, weather or schedule. Visiting a venue with custom furniture? Load its Penumbra mods before you enter.",
+        "Punchline": "Match your glamour, Moodles and title to where you are and what you're doing.",
+        "ApplicableVersion": "any",
+        "DalamudApiLevel": 15,
+        "LoadRequiredState": 0,
+        "LoadSync": false,
+        "Tags": [
+            "penumbra",
+            "automation",
+            "housing",
+            "profiles",
+            "glamour",
+            "minions"
+        ],
+        "RepoUrl": "https://github.com/bluecrimson-dev/dalamud-plugins",
+        "Changelog": "Contextual 1.2.1 — Character Select+ and Switcher preferences\n\nContext priority\n- Matching contexts now run from top to bottom. Lower rows can still supply other actions unless you enable Stop lower-priority contexts.\n- Upgrading from 1.2.0? Exact addresses no longer win automatically. Check your context order. For example, move a venue above Anywhere if you want its wardrobe to win there.\n\nCharacter conditions\n- Choose one or more Character Select+ characters under Conditions > Character. Combine them with your FFXIV character and job. Missing or duplicate names cannot trigger a context.\n- Check Character Select+ availability under Status > Integrations.\n\nGlamours\n- When On activation or On entry is Off, a new hint explains that linked glamours are available only in the Switcher. Choose a design or Random to equip one automatically.\n\nQuick Switcher\n- Choose Per context, Manual only or Always visible in Preferences. Manual only keeps automatic actions running quietly.\n- With Glamours and VFX both disabled, /ctx and Open go straight to configuration.\n\nShared settings\n- Update both clients before saving a Character Select+ condition or selecting Manual only.",
+        "DownloadLinkInstall": "https://github.com/bluecrimson-dev/dalamud-plugins/releases/download/contextual-v1.2.1.204/Contextual.zip",
+        "DownloadLinkUpdate": "https://github.com/bluecrimson-dev/dalamud-plugins/releases/download/contextual-v1.2.1.204/Contextual.zip",
+        "IconUrl": "https://bluecrimson-dev.github.io/dalamud-plugins/contextual/v1.2.1.204/icon.png",
+        "IsHide": false,
+        "IsTestingExclusive": false,
+        "LastUpdate": "1798583828",
+        "DownloadCount": 32
     }
 ]
